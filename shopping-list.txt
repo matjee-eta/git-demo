@@ -3,3 +3,5 @@ Shopping List
 - Eggs
 - Butter
 - Milk
+- Apples
+- Coffee
